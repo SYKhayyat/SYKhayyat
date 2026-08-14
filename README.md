@@ -1,7 +1,10 @@
 # Shaul Khayyat
 
-I build things that give me more say over my own computer. That is the whole thread. The
-projects are otherwise unrelated, and each one exists because the software I wanted did not.
+I build things that give me more power over my computer, and help me use my computer in exactly
+the way I want. Each of these projects came from thinking - Wow! Wouldn't it be cool to have a tool 
+to do all this! 
+
+Now, there is a tool.
 
 ### Declarative systems
 
@@ -10,7 +13,8 @@ projects are otherwise unrelated, and each one exists because the software I wan
 repositories, services, schedules, symlinks, OS and desktop settings, dotfile trees and
 firewall rules are declared in the same grammar and converged by the same command, driving the
 tools already installed. I have not found another program that does this without first asking
-you to adopt an entire operating system.
+you to adopt an entire complex operating system; Shall lets you stay on your OS (and even lets
+you keep your package manager).
 
 ### Hebrew writing
 
@@ -26,6 +30,8 @@ half: a Torah library that assumes you are going to write something. You find a 
 while learning and send it to what you are writing, and the citation in the finished PDF still
 opens the page it names three weeks later, on another machine, for whoever you sent it to.
 [**sefer-crates**](https://github.com/SYKhayyat/sefer-crates) is the contract the two share.
+Aside from working hand in hand with Ksav, it adds some nice features that other seforim readers
+do not have.
 
 ### Lisp, and window managers
 
