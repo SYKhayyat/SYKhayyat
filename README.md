@@ -1,8 +1,11 @@
 # Shaul Khayyat
 
-Most of what's here started the same way: I wanted a tool, went looking, didn't find one I
-liked, and wrote it. Mostly Rust, Common Lisp and TypeScript. Mostly about Hebrew text, Torah
-learning, and having more say over my own machines.
+Systems and application software, mostly in Rust, Common Lisp and TypeScript. The recurring
+interest is text: how you lay it out, how you address into it so that the address survives the
+text being edited, and how much of it you can fit on a device with a few megabytes to spare.
+
+At **CloudResearch** I red-teamed and built bots that find gaps in some of the industry's best
+live detection systems.
 
 ### Declarative systems
 
@@ -34,11 +37,11 @@ still opens the page it names three weeks later, on another machine, for whoever
 the [river](https://codeberg.org/river/river) Wayland compositor, written in Common Lisp. The
 layout model is a policy layer you can swap out rather than the program itself.
 
-### Phones nobody writes software for
+### Constrained devices
 
-I'm frum and yeshivish (an observant Jew, from the yeshiva world), and in my community the phone
-is usually a keypad phone by choice. No touchscreen, not much memory, and almost nothing written
-for it.
+D-pad only, no touchscreen, single-digit megabytes of headroom. I'm frum and yeshivish (an
+observant Jew, from the yeshiva world), and in my community these are the phones people carry by
+choice, so a fair amount of my application work targets them.
 
 [**OtzariaSonim**](https://github.com/SYKhayyat/OtzariaSonim) is a D-pad-driven seforim (Jewish
 texts) reader that fits the books and the meforshim (commentaries) graph into about 850 KB.
@@ -74,9 +77,6 @@ one system closure, three desktop sessions to pick from at the greeter, and two 
 specialisations for offline work.
 
 ---
-
-At CloudResearch I red-teamed and built bots that find gaps in some of the industry's best live
-detection systems.
 
 One semester from finishing a computer science degree. Always open to collaborate.
 
