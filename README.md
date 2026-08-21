@@ -4,8 +4,9 @@ Systems and application software, mostly in Rust, Common Lisp and TypeScript. Th
 interest is text: how you lay it out, how you address into it so that the address survives the
 text being edited, and how much of it you can fit on a device with a few megabytes to spare.
 
-At **CloudResearch** I red-teamed and built bots that find gaps in some of the industry's best
-live detection systems.
+At **CloudResearch** I red-teamed bot detection. I built the bots and the system that improved
+them, and the pair went on beating a best-in-class detection stack continuously rather than in
+one-off bypasses.
 
 ### Declarative systems
 
@@ -39,9 +40,7 @@ layout model is a policy layer you can swap out rather than the program itself.
 
 ### Constrained devices
 
-D-pad only, no touchscreen, single-digit megabytes of headroom. I'm frum and yeshivish (an
-observant Jew, from the yeshiva world), and in my community these are the phones people carry by
-choice, so a fair amount of my application work targets them.
+D-pad only, no touchscreen, single-digit megabytes to work in.
 
 [**OtzariaSonim**](https://github.com/SYKhayyat/OtzariaSonim) is a D-pad-driven seforim (Jewish
 texts) reader that fits the books and the meforshim (commentaries) graph into about 850 KB.
@@ -78,6 +77,6 @@ specialisations for offline work.
 
 ---
 
-One semester from finishing a computer science degree. Always open to collaborate.
+BS Computer Science, Touro University, expected February 2027. Always open to collaborate.
 
 shaulyoelkhayyat@gmail.com
