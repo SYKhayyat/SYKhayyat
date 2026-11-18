@@ -27,7 +27,7 @@ shares its foundations with Ksav through [**sefer-crates**](https://github.com/S
 the [river](https://codeberg.org/river/river) Wayland compositor, written in Common Lisp. Its
 layout model is a policy layer you can replace rather than the program itself.
 
-[**clt**](https://github.com/SYKhayyat/clt) is a task list that lives in your repository and is
+[**comtai**](https://github.com/SYKhayyat/comtai) is a task list that lives in your repository and is
 scoped to the branch, so it travels with the work and your coding agent can write to it.
 
 A few smaller things. [**rtl.nvim**](https://github.com/SYKhayyat/rtl.nvim) adds right-to-left
