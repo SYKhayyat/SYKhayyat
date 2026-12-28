@@ -12,16 +12,20 @@ dotfile trees and firewall rules are all declared in the same grammar and conver
 command, driving whatever tools are already installed. The point is to get declarative
 configuration without adopting NixOS, or even changing your package manager.
 
-[**Ksav**](https://github.com/SYKhayyat/ksav) (כְּתָב, writing) is a Hebrew-first typesetting and
-writing system built on [Typst](https://typst.app/). It behaves like a word processor, but every
-Hebrew command is a genuine Typst function, so a real compiler lays the document out instead of a
-browser approximating it. I write a lot of Hebrew, and the tooling for it is thin.
+[**shtar**](https://github.com/SYKhayyat/shtar) is a configuration tool whose config file is a
+Common Lisp program. You write the statements that shall be true, it probes each one and makes the
+missing ones true, and it can compile the whole run into one shell script for machines that do not
+have shtar.
 
-[**Girsa**](https://github.com/SYKhayyat/girsa) (גִּרְסָא, the text as received) is a Torah
-library that assumes you are going to write something. You find a mekor (source) while you are
-learning and send it to whatever you are working on, and the citation in the finished PDF still
-opens the page it names three weeks later, on another machine, for whoever you sent it to. It
-shares its foundations with Ksav through [**sefer-crates**](https://github.com/SYKhayyat/sefer-crates).
+[**Sefer**](https://github.com/SYKhayyat/sefer) is two programs in one repository, built for writing
+Torah. **Ksav** (כְּתָב, writing) is a Hebrew-first typesetting and writing system built on
+[Typst](https://typst.app/). It behaves like a word processor, but every Hebrew command is a genuine
+Typst function, so a real compiler lays the document out instead of a browser approximating it. I
+write a lot of Hebrew, and the tooling for it is thin. **Girsa** (גִּרְסָא, the text as received) is
+a Torah library that assumes you are going to write something. You find a mekor (source) while you
+are learning and send it to whatever you are working on, and the citation in the finished PDF still
+opens the page it names three weeks later, on another machine, for whoever you sent it to. The two
+are built on shared crates that live alongside them.
 
 [**LatticeWM**](https://github.com/SYKhayyat/LatticeWM) is an infinite-grid window manager for
 the [river](https://codeberg.org/river/river) Wayland compositor, written in Common Lisp. Its
@@ -47,10 +51,10 @@ without a touchscreen. [**Chovos Hayom**](https://github.com/SYKhayyat/Chovos_Ha
 learning daf by daf on an append-only event log, so that every count, streak and projection is a
 fold over that log.
 
-My [**Emacs configuration**](https://github.com/SYKhayyat/emacs-config) is literate and runs the
-same on NixOS, Linux, Windows and macOS, split so that the half which knows nothing about Hebrew
-is worth taking on its own. My [**NixOS configuration**](https://github.com/SYKhayyat/nixOS_config)
-is the machine half of that setup.
+My [**Emacs configurations**](https://github.com/SYKhayyat/emacs-configs) are three profiles (Hebrew
+notes, English notes and code) over one shared set of modules. They manage their own packages, so
+they need no Nix. My [**NixOS configuration**](https://github.com/SYKhayyat/nixOS_config) is the
+machine half of that setup.
 
 BS Computer Science, Touro University, expected February 2027. Always open to collaborate.
 
